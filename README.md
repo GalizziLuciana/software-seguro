@@ -54,16 +54,25 @@ software-seguro/
 │   │   └── objetivo_3_directory_listing.md
 │   └── Objetivo_4_Manejo_Inseguro_de_Errores/
 │       └── objetivo_4_manejo_inseguro_de_errores.md
-└── Modulo_II_Reporte_y_Brechas_Gestión_de_Sesiones_Autenticación_y_Control_de_Acceso/
-    ├── Objetivo_1_Auditoria_de_Cookies/
-    │   └── objetivo_1_auditoria_de_cookies.md
-    ├── Objetivo_2_Ingenieria_Inversa_JWT/
-    │   ├── objetivo_2_ingenieria_inversa_jwt.md
-    │   └── evidencia_token_local_storage.png
-    ├── Objetivo_3_Laboratorios/
-    │   └── objetivo_3_laboratorios.md
-    └── Objetivo_4_Ataque_Algoritmo_None/
-        └── objetivo_4_ataque_algoritmo_none.md
+├── Modulo_II_Reporte_y_Brechas_Gestión_de_Sesiones_Autenticación_y_Control_de_Acceso/
+│   ├── Objetivo_1_Auditoria_de_Cookies/
+│   │   └── objetivo_1_auditoria_de_cookies.md
+│   ├── Objetivo_2_Ingenieria_Inversa_JWT/
+│   │   ├── objetivo_2_ingenieria_inversa_jwt.md
+│   │   └── evidencia_token_local_storage.png
+│   ├── Objetivo_3_Laboratorios/
+│   │   └── objetivo_3_laboratorios.md
+│   └── Objetivo_4_Ataque_Algoritmo_None/
+│       └── objetivo_4_ataque_algoritmo_none.md
+└── Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/
+    ├── Objetivo_1_Inyeccion_Ciega_Blind_SQLi/
+    │   └── objetivo_1_inyeccion_ciega_blind_sqli.md
+    ├── Objetivo_2_Automatizacion_vs_Explotacion_Manual_sqlmap/
+    │   └── objetivo_2_automatizacion_vs_explotacion_manual_sqlmap.md
+    ├── Objetivo_3_Prepared_Statements/
+    │   └── objetivo_3_prepared_statements.md
+    └── Objetivo_4_Laboratorios/
+        └── objetivo_4_laboratorios.md
 ```
 
 ---
@@ -107,3 +116,12 @@ software-seguro/
 - [Objetivo 2 - Ingeniería Inversa a JSON Web Tokens (JWT)](Modulo_II_Reporte_y_Brechas_Gestión_de_Sesiones_Autenticación_y_Control_de_Acceso/Objetivo_2_Ingenieria_Inversa_JWT/objetivo_2_ingenieria_inversa_jwt.md).
 - [Objetivo 3 - Ejecución de los Laboratorios](Modulo_II_Reporte_y_Brechas_Gestión_de_Sesiones_Autenticación_y_Control_de_Acceso/Objetivo_3_Laboratorios/objetivo_3_laboratorios.md).
 - [Objetivo 4 - Análisis del Ataque de Algoritmo "None"](Modulo_II_Reporte_y_Brechas_Gestión_de_Sesiones_Autenticación_y_Control_de_Acceso/Objetivo_4_Ataque_Algoritmo_None/objetivo_4_ataque_algoritmo_none.md).
+
+### Módulo III
+
+#### Explotación Profunda: Vulnerabilidades de Inyección (SQLi)
+
+- [Objetivo 1 - El Arte de la Inyección Ciega (Blind SQLi)](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_1_Inyeccion_Ciega_Blind_SQLi/objetivo_1_inyeccion_ciega_blind_sqli.md).
+- [Objetivo 2 - Automatización vs Explotación Manual (sqlmap)](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_2_Automatizacion_vs_Explotacion_Manual_sqlmap/objetivo_2_automatizacion_vs_explotacion_manual_sqlmap.md).
+- [Objetivo 3 - La Única Mitigación Definitiva (Prepared Statements)](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_3_Prepared_Statements/objetivo_3_prepared_statements.md).
+- [Objetivo 4 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_4_Laboratorios/objetivo_4_laboratorios.md).
