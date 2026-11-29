@@ -73,13 +73,22 @@ software-seguro/
 │   │   └── objetivo_3_prepared_statements.md
 │   └── Objetivo_4_Laboratorios/
 │       └── objetivo_4_laboratorios.md
-└── Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/
-    ├── Objetivo_1_Evasion_de_Filtros_WAF_Bypass/
-    │   └── objetivo_1_evasion_de_filtros_waf_bypass.md
-    ├── Objetivo_2_Anatomia_del_DOM_XSS/
-    │   └── objetivo_2_anatomia_del_dom_xss.md
-    ├── Objetivo_3_Defensa_en_Profundidad_Encoding_y_CSP/
-    │   └── objetivo_3_defensa_en_profundidad_encoding_y_csp.md
+├── Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/
+│   ├── Objetivo_1_Evasion_de_Filtros_WAF_Bypass/
+│   │   └── objetivo_1_evasion_de_filtros_waf_bypass.md
+│   ├── Objetivo_2_Anatomia_del_DOM_XSS/
+│   │   └── objetivo_2_anatomia_del_dom_xss.md
+│   ├── Objetivo_3_Defensa_en_Profundidad_Encoding_y_CSP/
+│   │   └── objetivo_3_defensa_en_profundidad_encoding_y_csp.md
+│   └── Objetivo_4_Laboratorios/
+│       └── objetivo_4_laboratorios.md
+└── Modulo_III_Explotacion_Profunda_Manipulacion_de_Peticiones_CSRF_y_SSRF/
+    ├── Objetivo_1_Anatomia_de_un_Ataque_CSRF/
+    │   └── objetivo_1_anatomia_de_un_ataque_csrf.md
+    ├── Objetivo_2_SSRF_y_el_Peligro_en_la_Nube/
+    │   └── objetivo_2_ssrf_y_el_peligro_en_la_nube.md
+    ├── Objetivo_3_XSS_vs_CSRF/
+    │   └── objetivo_3_xss_vs_csrf.md
     └── Objetivo_4_Laboratorios/
         └── objetivo_4_laboratorios.md
 ```
@@ -141,3 +150,10 @@ software-seguro/
 - [Objetivo 2 - Anatomía del DOM XSS](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_2_Anatomia_del_DOM_XSS/objetivo_2_anatomia_del_dom_xss.md).
 - [Objetivo 3 - Defensa en Profundidad (Encoding y CSP)](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_3_Defensa_en_Profundidad_Encoding_y_CSP/objetivo_3_defensa_en_profundidad_encoding_y_csp.md).
 - [Objetivo 4 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_4_Laboratorios/objetivo_4_laboratorios.md).
+
+#### Explotación Profunda: Manipulación de Peticiones (CSRF y SSRF)
+
+- [Objetivo 1 - Anatomía de un Ataque CSRF](Modulo_III_Explotacion_Profunda_Manipulacion_de_Peticiones_CSRF_y_SSRF/Objetivo_1_Anatomia_de_un_Ataque_CSRF/objetivo_1_anatomia_de_un_ataque_csrf.md).
+- [Objetivo 2 - SSRF y el Peligro en la Nube (AWS/GCP)](Modulo_III_Explotacion_Profunda_Manipulacion_de_Peticiones_CSRF_y_SSRF/Objetivo_2_SSRF_y_el_Peligro_en_la_Nube/objetivo_2_ssrf_y_el_peligro_en_la_nube.md).
+- [Objetivo 3 - XSS vs CSRF](Modulo_III_Explotacion_Profunda_Manipulacion_de_Peticiones_CSRF_y_SSRF/Objetivo_3_XSS_vs_CSRF/objetivo_3_xss_vs_csrf.md).
+- [Objetivo 4 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Manipulacion_de_Peticiones_CSRF_y_SSRF/Objetivo_4_Laboratorios/objetivo_4_laboratorios.md).
