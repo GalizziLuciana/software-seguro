@@ -102,7 +102,10 @@ software-seguro/
 │       └── objetivo_4_laboratorios.md
 └── Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/
     ├── Objetivo_1_Laboratorios/
-    │   └── objetivo_1_laboratorios.md
+    │   ├── objetivo_1_laboratorios.md
+    │   ├── objetivo_1_laboratorios.pdf
+    │   ├── recon_venta_de_autos.py
+    │   └── race_el_analista.py
     ├── Objetivo_2_Manipulacion_Transaccional_Cantidades_Negativas/
     │   └── objetivo_2_manipulacion_transaccional_cantidades_negativas.md
     ├── Objetivo_3_Condicion_de_Carrera_Race_Condition/
@@ -184,7 +187,7 @@ software-seguro/
 
 #### Explotación Profunda: Lógica de Negocio y Validaciones
 
-- [Objetivo 1 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_1_Laboratorios/objetivo_1_laboratorios.md).
+- [Objetivo 1 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_1_Laboratorios/objetivo_1_laboratorios.md): Venta de autos (IDOR + canal lateral) y El analista (race condition). Incluye el [PDF](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_1_Laboratorios/objetivo_1_laboratorios.pdf).
 - [Objetivo 2 - Análisis de Manipulación Transaccional (Cantidades Negativas)](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_2_Manipulacion_Transaccional_Cantidades_Negativas/objetivo_2_manipulacion_transaccional_cantidades_negativas.md).
 - [Objetivo 3 - Anatomía de una Condición de Carrera (Race Condition)](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_3_Condicion_de_Carrera_Race_Condition/objetivo_3_condicion_de_carrera_race_condition.md).
 - [Objetivo 4 - El Punto Ciego de los Escáneres Automatizados](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_4_Punto_Ciego_de_los_Escaneres/objetivo_4_punto_ciego_de_los_escaneres.md).
