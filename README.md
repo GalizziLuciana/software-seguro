@@ -110,8 +110,10 @@ software-seguro/
     │   └── objetivo_2_manipulacion_transaccional_cantidades_negativas.md
     ├── Objetivo_3_Condicion_de_Carrera_Race_Condition/
     │   └── objetivo_3_condicion_de_carrera_race_condition.md
-    └── Objetivo_4_Punto_Ciego_de_los_Escaneres/
-        └── objetivo_4_punto_ciego_de_los_escaneres.md
+    ├── Objetivo_4_Punto_Ciego_de_los_Escaneres/
+    │   └── objetivo_4_punto_ciego_de_los_escaneres.md
+    └── Objetivo_5_Espejismo_del_Cifrado_en_el_Cliente/
+        └── objetivo_5_espejismo_del_cifrado_en_el_cliente.md
 ```
 
 ---
@@ -191,3 +193,4 @@ software-seguro/
 - [Objetivo 2 - Análisis de Manipulación Transaccional (Cantidades Negativas)](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_2_Manipulacion_Transaccional_Cantidades_Negativas/objetivo_2_manipulacion_transaccional_cantidades_negativas.md).
 - [Objetivo 3 - Anatomía de una Condición de Carrera (Race Condition)](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_3_Condicion_de_Carrera_Race_Condition/objetivo_3_condicion_de_carrera_race_condition.md).
 - [Objetivo 4 - El Punto Ciego de los Escáneres Automatizados](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_4_Punto_Ciego_de_los_Escaneres/objetivo_4_punto_ciego_de_los_escaneres.md).
+- [Objetivo 5 - El Espejismo del Cifrado en el Cliente (Frontend Encryption)](Modulo_III_Explotacion_Profunda_Logica_de_Negocio_y_Validaciones/Objetivo_5_Espejismo_del_Cifrado_en_el_Cliente/objetivo_5_espejismo_del_cifrado_en_el_cliente.md).
