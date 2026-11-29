@@ -64,13 +64,22 @@ software-seguro/
 │   │   └── objetivo_3_laboratorios.md
 │   └── Objetivo_4_Ataque_Algoritmo_None/
 │       └── objetivo_4_ataque_algoritmo_none.md
-└── Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/
-    ├── Objetivo_1_Inyeccion_Ciega_Blind_SQLi/
-    │   └── objetivo_1_inyeccion_ciega_blind_sqli.md
-    ├── Objetivo_2_Automatizacion_vs_Explotacion_Manual_sqlmap/
-    │   └── objetivo_2_automatizacion_vs_explotacion_manual_sqlmap.md
-    ├── Objetivo_3_Prepared_Statements/
-    │   └── objetivo_3_prepared_statements.md
+├── Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/
+│   ├── Objetivo_1_Inyeccion_Ciega_Blind_SQLi/
+│   │   └── objetivo_1_inyeccion_ciega_blind_sqli.md
+│   ├── Objetivo_2_Automatizacion_vs_Explotacion_Manual_sqlmap/
+│   │   └── objetivo_2_automatizacion_vs_explotacion_manual_sqlmap.md
+│   ├── Objetivo_3_Prepared_Statements/
+│   │   └── objetivo_3_prepared_statements.md
+│   └── Objetivo_4_Laboratorios/
+│       └── objetivo_4_laboratorios.md
+└── Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/
+    ├── Objetivo_1_Evasion_de_Filtros_WAF_Bypass/
+    │   └── objetivo_1_evasion_de_filtros_waf_bypass.md
+    ├── Objetivo_2_Anatomia_del_DOM_XSS/
+    │   └── objetivo_2_anatomia_del_dom_xss.md
+    ├── Objetivo_3_Defensa_en_Profundidad_Encoding_y_CSP/
+    │   └── objetivo_3_defensa_en_profundidad_encoding_y_csp.md
     └── Objetivo_4_Laboratorios/
         └── objetivo_4_laboratorios.md
 ```
@@ -125,3 +134,10 @@ software-seguro/
 - [Objetivo 2 - Automatización vs Explotación Manual (sqlmap)](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_2_Automatizacion_vs_Explotacion_Manual_sqlmap/objetivo_2_automatizacion_vs_explotacion_manual_sqlmap.md).
 - [Objetivo 3 - La Única Mitigación Definitiva (Prepared Statements)](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_3_Prepared_Statements/objetivo_3_prepared_statements.md).
 - [Objetivo 4 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Vulnerabilidades_de_Inyeccion_SQLi/Objetivo_4_Laboratorios/objetivo_4_laboratorios.md).
+
+#### Explotación Profunda: Cross-Site Scripting (XSS)
+
+- [Objetivo 1 - El Arte de la Evasión de Filtros (WAF Bypass)](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_1_Evasion_de_Filtros_WAF_Bypass/objetivo_1_evasion_de_filtros_waf_bypass.md).
+- [Objetivo 2 - Anatomía del DOM XSS](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_2_Anatomia_del_DOM_XSS/objetivo_2_anatomia_del_dom_xss.md).
+- [Objetivo 3 - Defensa en Profundidad (Encoding y CSP)](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_3_Defensa_en_Profundidad_Encoding_y_CSP/objetivo_3_defensa_en_profundidad_encoding_y_csp.md).
+- [Objetivo 4 - Ejecución de los Laboratorios](Modulo_III_Explotacion_Profunda_Cross_Site_Scripting_XSS/Objetivo_4_Laboratorios/objetivo_4_laboratorios.md).
