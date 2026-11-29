@@ -46,7 +46,10 @@ software-seguro/
 │   │   ├── objetivo_1_caza_pasiva.pdf
 │   │   └── evidencia_*.png
 │   ├── Objetivo_2_Laboratorio_Asistencia/
-│   │   └── objetivo_2_laboratorio_asistencia.md
+│   │   ├── objetivo_2_laboratorio_asistencia.md
+│   │   ├── objetivo_2_laboratorio_asistencia.pdf
+│   │   ├── enumeracion_timing.py
+│   │   └── evidencia_*.png
 │   ├── Objetivo_3_Directory_Listing/
 │   │   └── objetivo_3_directory_listing.md
 │   └── Objetivo_4_Manejo_Inseguro_de_Errores/
@@ -94,7 +97,7 @@ software-seguro/
 #### Reporte y Brechas: Errores de Configuración (Security Misconfiguration)
 
 - [Objetivo 1 - Caza Pasiva de Configuraciones Inseguras](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_1_Caza_Pasiva_de_Configuraciones_Inseguras/objetivo_1_caza_pasiva_de_configuraciones_inseguras.md).
-- [Objetivo 2 - Laboratorio Asistencia](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_2_Laboratorio_Asistencia/objetivo_2_laboratorio_asistencia.md).
+- [Objetivo 2 - Laboratorio Asistencia](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_2_Laboratorio_Asistencia/objetivo_2_laboratorio_asistencia.md): enumeración por canal lateral de temporización. Incluye el [PDF](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_2_Laboratorio_Asistencia/objetivo_2_laboratorio_asistencia.pdf).
 - [Objetivo 3 - Peligros del Directory Listing](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_3_Directory_Listing/objetivo_3_directory_listing.md).
 - [Objetivo 4 - Manejo Inseguro de Errores (Stack Traces)](Modulo_II_Reporte_y_Brechas_Errores_de_Configuración_Security_Misconfiguration/Objetivo_4_Manejo_Inseguro_de_Errores/objetivo_4_manejo_inseguro_de_errores.md).
 
