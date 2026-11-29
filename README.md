@@ -27,6 +27,15 @@ software-seguro/
 │   │   └── objetivo_2_escaneo_de_red.md
 │   └── Objetivo_3_Reconocimiento_Cotidiano/
 │       └── objetivo_3_reconocimiento_cotidiano.md
+├── Modulo_I_Fundamentos_Herramientas_de_Interceptacion_y_Enumeracion_Activa/
+│   ├── Objetivo_1_MITM_Local_Configuracion_y_Certificado_CA/
+│   │   ├── objetivo_1_mitm_local_configuracion_y_certificado_ca.md
+│   │   └── evidencia_*.png
+│   ├── Objetivo_2_Manipulacion_Manual_de_Peticiones_Repeater/
+│   │   ├── objetivo_2_manipulacion_manual_de_peticiones_repeater.md
+│   │   └── evidencia_repeater_*.png
+│   └── Objetivo_3_Automatizacion_y_Fuerza_Bruta/
+│       └── objetivo_3_automatizacion_y_fuerza_bruta.md
 ├── Modulo_II_Reporte_y_Brechas_Metodología_de_Reporte_Profesional_y_CVSS/
 │   ├── Objetivo_1_Estandarizacion_de_Vulnerabilidades/
 │   │   └── objetivo_1_estandarizacion_de_vulnerabilidades.md
@@ -111,6 +120,12 @@ software-seguro/
 - [Objetivo 1 - Puertos y servicios esenciales](Modulo_I_Information_Gathering_y_Reconocimiento/Objetivo_1_puertos_y_servicios_esenciales/objetivo_1_puertos_y_servicios_esenciales.md).
 - [Objetivo 2 - Escaneo de Red](Modulo_I_Information_Gathering_y_Reconocimiento/Objetivo_2_Escaneo_de_Red/objetivo_2_escaneo_de_red.md).
 - [Objetivo 3 - Reconocimiento Cotidiano](Modulo_I_Information_Gathering_y_Reconocimiento/Objetivo_3_Reconocimiento_Cotidiano/objetivo_3_reconocimiento_cotidiano.md).
+
+#### Fundamentos: Herramientas de Intercepción y Enumeración Activa
+
+- [Objetivo 1 - Man-in-the-Middle Local (Configuración y Certificado CA)](Modulo_I_Fundamentos_Herramientas_de_Interceptacion_y_Enumeracion_Activa/Objetivo_1_MITM_Local_Configuracion_y_Certificado_CA/objetivo_1_mitm_local_configuracion_y_certificado_ca.md).
+- [Objetivo 2 - Manipulación Manual de Peticiones (Repeater)](Modulo_I_Fundamentos_Herramientas_de_Interceptacion_y_Enumeracion_Activa/Objetivo_2_Manipulacion_Manual_de_Peticiones_Repeater/objetivo_2_manipulacion_manual_de_peticiones_repeater.md).
+- [Objetivo 3 - Análisis de Automatización y Fuerza Bruta](Modulo_I_Fundamentos_Herramientas_de_Interceptacion_y_Enumeracion_Activa/Objetivo_3_Automatizacion_y_Fuerza_Bruta/objetivo_3_automatizacion_y_fuerza_bruta.md).
 
 ### Módulo II
 
